@@ -1,0 +1,8 @@
+[MASTER]
+recursive=yes
+
+[MESSAGES CONTROL]
+# C, R - стиль і рефакторинг (за завданням);
+# not-callable - хибне спрацювання на декоратори behave (@given/@when/@then);
+# unused-argument - сигнатура хуків behave фіксована: (context, scenario).
+disable=C,R,not-callable,unused-argument
